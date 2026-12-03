@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PulseDL.App/PulseDL.App.csproj" />
+    <Project Path="src/PulseDL.Core/PulseDL.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PulseDL.Tests/PulseDL.Tests.csproj" />
+  </Folder>
+</Solution>

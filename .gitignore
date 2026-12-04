@@ -3,5 +3,6 @@ obj/
 .vs/
 *.user
 *.suo
-dist/
+dist/*
+!dist/PulseDL.exe
 *.log
